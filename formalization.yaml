@@ -1,0 +1,54 @@
+version: 'v0.4'
+project:
+  name: 'Fuglede’s conjecture for three-primary cyclic groups with one odd prime of exponent one'
+  description: >-
+    Ordinary spectrality is equivalent to unique translational tiling for all
+    nonempty subsets of cyclic group order s q^b r^c, s odd, s,q,r distinct
+    primes, b,c positive. The proof uses weighted two-primary rank over foreign
+    residue fields and exact terminal prime reductions.
+  authors: ['鼠田源五郎']
+  license: 'CC-BY-4.0'
+  responsible_maintainers: ['鼠田源五郎']
+classification:
+  arxiv: ['math.CA', 'math.NT']
+  msc2020: ['42A63', '43A25', '05B45']
+sources:
+  - title: 'Fuglede’s conjecture in three-prime cyclic groups with one odd prime of exponent one'
+    authors: ['鼠田源五郎']
+    id: 'doi:10.5281/zenodo.25688500'
+    location: 'https://doi.org/10.5281/zenodo.25688500'
+    type: preprint
+    relationship: formalizes
+    license: 'CC-BY-4.0'
+    author_endorsement: participated
+    note: 'Paper and formal proof developed together under the author’s direction.'
+  - title: 'Fuglede’s conjecture holds on Z_{p^a q^b}'
+    authors: ['Zi-Jian Song', 'Wei-Jie Wang']
+    id: 'arXiv:2611.38476v1'
+    relationship: background
+  - title: 'Integer tiles are spectral sets: a proof of the Coven-Meyerowitz conjecture'
+    authors: ['Wenchuan Hu', 'Chunlin Li', 'Chao Wang', 'Erxiao Wang', 'Jie Wu', 'Fuhai Zhu']
+    id: 'arXiv:2609.14026v2'
+    relationship: background
+  - title: 'Fuglede’s conjecture on cyclic groups of orders p^n m and p^n q^a m'
+    authors: ['Ali Uyar']
+    id: 'doi:10.5281/zenodo.25109611'
+    relationship: background
+    note: 'Vendored UyarCyclic Lean code retains the Apache-2.0 license.'
+related_formalizations: []
+status:
+  scope: 'Literal nonempty ordinary spectral/tiling iff, arbitrary positive exponents of the other two primes, odd exponent-one terminal axis. The original proof is compiled; independent comparator replay requested.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ['propext', 'Classical.choice', 'Quot.sound']
+automation:
+  methods:
+    - method: agent
+      models: ['OpenAI GPT research and formalization agents']
+      framework: 'ChatGPT and Lean formalization'
+      tool_setup: 'AI-assisted mathematical proof development, Lean 4.35.0 and pinned Mathlib'
+      cost:
+        wall_time: 'Not tracked separately'
+        spend_usd: 'Subscription-based; not tracked'
+        hardware: 'Cloud research and remote Lean builds'
+  notes: 'Human-directed research, AI-assisted proof and formalization. Independent replay requested for literal wrapper theorems.'
