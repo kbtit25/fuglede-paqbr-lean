@@ -52,3 +52,6 @@ automation:
         spend_usd: 'Subscription-based; not tracked'
         hardware: 'Cloud research and remote Lean builds'
   notes: 'Human-directed research, AI-assisted proof and formalization. Independent replay requested for literal wrapper theorems.'
+review:
+  status: agent-reviewed
+  notes: 'AI-assisted review; independent Palomar verification pending.'
